@@ -1,0 +1,22 @@
+atribut,nilai
+nama_file,dataset_asli.csv
+judul_dataset,Seattle Building Energy Benchmarking (2020-2025)
+sumber_instansi,"City of Seattle, Washington (Office of Sustainability & Environment)"
+portal_sumber,https://cos-data.seattle.gov/ (City of Seattle Open Data Portal)
+deskripsi_singkat,"Dataset tahunan kinerja energi bangunan komersial dan hunian bertingkat di Kota Seattle yang mencakup identitas properti, dimensi fisik bangunan, konsumsi energi berdasarkan jenis bahan bakar, intensitas penggunaan energi (EUI), skor efisiensi ENERGY STAR, dan emisi gas rumah kaca."
+periode_data,"2020-2025 (berdasarkan kolom DataYear: 2020=2070, 2021=3148, 2022=3427, 2023=3552, 2024=3515, 2025=3629)"
+format_file,"CSV (UTF-8, pemisah koma)"
+ukuran_file_bytes,8388608
+jumlah_baris,19341
+jumlah_kolom,46
+jumlah_baris_duplikat,0
+daftar_lengkap_kolom,OSEBuildingID; DataYear; BuildingName; BuildingType; TaxParcelIdentificationNumber; Address; City; State; ZipCode; Latitude; Longitude; Neighborhood; CouncilDistrictCode; YearBuilt; NumberofFloors; NumberofBuildings; PropertyGFATotal; PropertyGFABuildings; PropertyGFAParking; SelfReportGFATotal; SelfReportGFABuildings; SelfReportParking; ENERGYSTARScore; SiteEUIWN(kBtu/sf); SiteEUI(kBtu/sf); SiteEnergyUse(kBtu); SiteEnergyUseWN(kBtu); SourceEUIWN(kBtu/sf); SourceEUI(kBtu/sf); EPAPropertyType; LargestPropertyUseType; LargestPropertyUseTypeGFA; SecondLargestPropertyUseType; SecondLargestPropertyUseTypeGFA; ThirdLargestPropertyUseType; ThirdLargestPropertyUseTypeGFA; Electricity(kWh); SteamUse(kBtu); NaturalGas(therms); ComplianceStatus; ComplianceIssue; Electricity(kBtu); NaturalGas(kBtu); TotalGHGEmissions; GHGEmissionsIntensity; Demolished
+variabel_kunci_identitas_lokasi,OSEBuildingID; DataYear; BuildingName; BuildingType; TaxParcelIdentificationNumber; Address; City; State; ZipCode; Latitude; Longitude; Neighborhood; CouncilDistrictCode
+variabel_kunci_fisik_bangunan,YearBuilt; NumberofFloors; NumberofBuildings; PropertyGFATotal; PropertyGFABuildings; PropertyGFAParking; SelfReportGFATotal; SelfReportGFABuildings; SelfReportParking; EPAPropertyType; LargestPropertyUseType; LargestPropertyUseTypeGFA; SecondLargestPropertyUseType; SecondLargestPropertyUseTypeGFA; ThirdLargestPropertyUseType; ThirdLargestPropertyUseTypeGFA
+variabel_kunci_energi_dan_intensitas,SiteEUI(kBtu/sf); SiteEUIWN(kBtu/sf); SourceEUI(kBtu/sf); SourceEUIWN(kBtu/sf); SiteEnergyUse(kBtu); SiteEnergyUseWN(kBtu); Electricity(kWh); Electricity(kBtu); NaturalGas(therms); NaturalGas(kBtu); SteamUse(kBtu)
+variabel_kunci_emisi_dan_kepatuhan,ENERGYSTARScore; TotalGHGEmissions; GHGEmissionsIntensity; ComplianceStatus; ComplianceIssue; Demolished
+catatan_nilai_kosong,"SteamUse(kBtu): 18.686 (96,61%); ThirdLargestPropertyUseTypeGFA: 15.429 (79,77%); ThirdLargestPropertyUseType: 14.894 (77,01%); SecondLargestPropertyUseTypeGFA: 9.238 (47,76%); SecondLargestPropertyUseType: 8.334 (43,09%); NaturalGas(therms): 7.265 (37,56%); NaturalGas(kBtu): 7.263 (37,55%); ENERGYSTARScore: 5.000 (25,85%); GHGEmissionsIntensity: 1.092 (5,65%); TotalGHGEmissions: 1.076 (5,56%); ComplianceIssue: 1.053 (5,44%); SiteEUIWN(kBtu/sf): 812 (4,20%); SiteEnergyUseWN(kBtu): 808 (4,18%); SiteEUI(kBtu/sf): 527 (2,72%); SourceEUI(kBtu/sf): 527 (2,72%)."
+catatan_pembersihan_data,"Nilai kosong pada kolom numerik diimputasi dengan median, sedangkan kolom kategorikal dengan modus. Berkas dataset_asli.csv dipertahankan utuh tanpa modifikasi langsung."
+penulis_laporan,Silvester Sorimangaraja (NIM 1520625089)
+lisensi_data,City of Seattle Open Data Terms of Use / Public Domain (cek halaman sumber resmi di cos-data.seattle.gov untuk tautan lisensi terbaru)
+tanggal_pembuatan_metadata,2026-12-20
